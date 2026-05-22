@@ -1,0 +1,6 @@
+{
+  "name": "C2B Sourcing",
+  "description": "An ultra-minimalist and highly converting landing page for a B2B product sourcing and cargo service linking dropshippers and e-commerce stores directly with factories in China (Changsha, Hunan). Includes an AI Sourcing Feasibility & Profit Calculator and a Competitor Comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
